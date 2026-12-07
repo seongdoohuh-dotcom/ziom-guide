@@ -1,6 +1,5 @@
 /* 앱(ziom)의 색과 글꼴을 그대로: 바탕 #fafaf8, 글 #1d1d1b, 청록 #2e6e68, 고운돋움. 경구는 고운바탕. */
-:root{color-scheme:light dark;--bg:#fafaf8;--surface:#fff;--surface-2:#f4f4f1;--ink:#1d1d1b;--ink-2:#4f4f49;--muted:#6f6f69;--line:#e3e3de;--accent:#2e6e68;--accent-soft:#e6efee;--paper:#f4f0e6;--l1:#1f7a3e;--l1t:#eaf6ee;--lock:#efefec;--lock-ink:#8d8d86}
-@media (prefers-color-scheme:dark){:root{--bg:#121211;--surface:#1b1b1a;--surface-2:#242422;--ink:#ecebe6;--ink-2:#c6c5bf;--muted:#a4a39c;--line:#2c2c2a;--accent:#8fcbc3;--accent-soft:#1f2b2a;--paper:#1e1c18;--l1:#7fd08a;--l1t:#1e2a21;--lock:#20201f;--lock-ink:#77776f}}
+:root{color-scheme:light;--bg:#fff;--surface:#fff;--surface-2:#f4f4f1;--ink:#1d1d1b;--ink-2:#4f4f49;--muted:#6f6f69;--line:#e3e3de;--accent:#2e6e68;--accent-soft:#e6efee;--paper:#f4f0e6;--l1:#1f7a3e;--l1t:#eaf6ee;--lock:#efefec;--lock-ink:#8d8d86}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 'Gowun Dodum','Apple SD Gothic Neo','Noto Sans KR',sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}

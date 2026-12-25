@@ -1,5 +1,5 @@
 /* 12-07 대문 기획안: 늘 흰 바탕, 먹색 글, 강조는 로고의 짙은 초록 #4f6630. 본문 고운돋움, 제목 Cinzel(영어) · Noto Serif KR 900(한국어), 경구 고운바탕. */
-:root{color-scheme:light;--bg:#fff;--surface:#fff;--surface-2:#f4f4f1;--ink:#1a1a18;--ink-2:#4f4f49;--muted:#6f6f69;--line:#e3e3de;--accent:#4f6630;--accent-soft:#f0f4e8;--paper:#f4f0e6;--l1:#1f7a3e;--l1t:#eaf6ee;--lock:#efefec;--lock-ink:#8d8d86}
+:root{color-scheme:light dark;--bg:#fff;--surface:#fff;--surface-2:#f4f4f1;--ink:#1a1a18;--ink-2:#4f4f49;--muted:#6f6f69;--line:#e3e3de;--accent:#4f6630;--accent-soft:#f0f4e8;--paper:#f4f0e6;--l1:#1f7a3e;--l1t:#eaf6ee;--lock:#efefec;--lock-ink:#8d8d86}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 'Gowun Dodum','Apple SD Gothic Neo','Noto Sans KR',sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
@@ -37,3 +37,8 @@ p{margin:0 0 14px}
 main.wrap{padding-top:40px;padding-bottom:64px}
 
 .nav a.ytl{gap:6px}.nav a.ytl svg{flex:none}
+
+/* The page says it has both (light dark) and its content stays light: Safari darkens by itself
+   a page that says it is light alone (iOS 27.3 · macOS Adaptive Dark Mode, 2026-12-25). */
+html{background:#fff}
+body{color-scheme:only light}

@@ -47,7 +47,7 @@ html[lang=ko] .inside h2{font:900 38px/1.25 'Noto Serif KR',serif}
 .hcard:hover{border-color:#b9c7a4;box-shadow:0 14px 30px -20px rgba(40,50,20,.35)}
 .hcard .pic{aspect-ratio:4/3;background:#f3f6ec;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .hcard .pic img{width:100%;height:100%;object-fit:cover}
-.hcard .pic.fig img{object-fit:contain;padding:18px 18px 0}
+.hcard .pic.fig{background:#fafaf8}.hcard .pic.fig img{object-fit:contain;padding:8px 18px 0}
 .hcard .pic.life img{object-position:30% 50%}
 .hcard .pic.q{font:700 80px/1 'Gowun Batang',serif;color:#7d9d57}
 .hcard .tx{padding:18px 20px 22px}
@@ -59,6 +59,48 @@ html[lang=ko] .votd .lbl{font:400 14px/1 'Gowun Dodum',sans-serif;letter-spacing
 .votd blockquote{font:400 30px/1.6 'Gowun Batang',serif;max-width:820px;margin:22px auto 16px;text-wrap:balance}
 .votd .src{color:var(--muted);font-size:15px;margin:0}
 .votd .src a{color:var(--muted)}
+
+.sec{padding:96px 0 0}
+.sec .eb{font:600 13px/1 Cinzel,serif;letter-spacing:.22em;color:var(--accent);margin:0 0 18px;text-transform:uppercase}
+html[lang=ko] .sec .eb{font:400 14px/1 'Gowun Dodum',sans-serif;letter-spacing:.18em;text-transform:none}
+.sec h2{font:700 40px/1.18 Cinzel,serif;margin:0 0 18px}
+html[lang=ko] .sec h2{font:900 38px/1.3 'Noto Serif KR',serif}
+.sec .p{font-size:19px;line-height:1.7;color:var(--ink-2);margin:0 0 24px;max-width:560px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center}
+.split.rev{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.split.rev .media{order:-1}
+.media video,.media .vid{display:block;width:100%;aspect-ratio:688/456;border-radius:22px;background:#e9e4da;object-fit:cover;box-shadow:0 30px 60px -30px rgba(60,50,30,.35)}
+.mvlist{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-size:15.5px;color:var(--ink-2)}
+.mvlist li{display:flex;gap:8px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line)}
+.mvlist .lv{flex:none;font-size:12px;border-radius:999px;padding:1px 8px;background:#eef3e6;color:#4f6630}
+.mvlist .lv.m{background:#e9eef6;color:#3e5a86}
+.road{border-radius:22px;overflow:hidden;background:#f6f4ef;box-shadow:0 30px 60px -34px rgba(60,50,30,.35)}
+.road img.strip-art{display:block;width:100%;height:auto}
+.places{list-style:none;margin:0;padding:18px 18px 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 10px}
+.places li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;font-size:13px;color:var(--ink-2);line-height:1.35}
+.places img{width:52px;height:52px;border-radius:50%;display:block}
+.places li.locked img{opacity:.92}
+.places .d{font-size:12px;color:var(--muted)}
+.places li.more{justify-content:center;color:var(--muted)}
+.tiers{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tiers li{border:1px solid var(--line);border-radius:18px;padding:22px 18px 20px;background:#fff}
+.tiers b{display:block;font:400 20px/1.3 'Gowun Dodum',sans-serif;margin-bottom:6px;color:var(--ink)}
+.tiers span{font-size:14.5px;color:var(--ink-2);line-height:1.55}
+.gm{background:linear-gradient(180deg,#f7f5ef,#fff);border-radius:28px;padding:56px 56px 44px;margin-top:96px}
+.gm .sec{padding:0}
+.gm .note{font-size:14.5px;color:var(--muted);margin:0}
+.yt{display:flex;gap:28px;align-items:center;border:1px solid var(--line);border-radius:28px;padding:36px 40px;margin-top:96px}
+.yt .ic{flex:none;width:96px;height:96px;border-radius:50%;overflow:hidden;box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
+.yt .ic img{width:100%;height:100%;display:block}
+.yt .sec{padding:0;flex:1}.yt h2{font-size:30px!important;margin-bottom:10px}
+.yt .p{margin-bottom:0;font-size:17px}
+.btn.yt-b{background:#fff;color:var(--ink);border:1px solid #cfcec8;gap:10px;flex:none}
+.soon a{color:inherit}
+.nav a.ytl{gap:6px}
+@media (max-width:1020px){.split,.split.rev{grid-template-columns:1fr;gap:28px}.split.rev .media{order:0}.gm{padding:40px 30px 32px}}
+@media (max-width:760px){.sec{padding:64px 0 0}.sec h2{font-size:28px}html[lang=ko] .sec h2{font-size:28px}.sec .p{font-size:17px}
+ .mvlist{grid-template-columns:1fr}.places{grid-template-columns:repeat(3,minmax(0,1fr))}.tiers{grid-template-columns:1fr}
+ .gm{margin-top:64px;padding:32px 22px 26px;border-radius:22px}.yt{flex-direction:column;align-items:flex-start;padding:28px 22px;margin-top:64px}.yt .ic{width:72px;height:72px}}
+
 @media (max-width:1020px){
  .hero{grid-template-columns:1fr;padding:36px 0 50px;gap:10px}
  .hero h1{font-size:60px}
@@ -93,24 +135,35 @@ html[lang=ko] .votd .lbl{font:400 14px/1 'Gowun Dodum',sans-serif;letter-spacing
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="index.html"><img src="../logo/ziom-face-192.webp" alt="" width="40" height="40"><span class="bn">ziom</span></a><nav class="nav" aria-label="메뉴"><a href="dogam/index.html">자세 도감</a><a href="sequences.html">시퀀스</a><a href="verses.html">경구</a><a href="life-cycle.html">생애 주기</a><a href="support.html">도움말</a><a class="langsw" hreflang="en" lang="en" href="../">English</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><img src="../logo/ziom-face-192.webp" alt="" width="40" height="40"><span class="bn">ziom</span></a><nav class="nav" aria-label="메뉴"><a href="dogam/index.html">자세 도감</a><a href="sequences.html">시퀀스</a><a href="verses.html">경구</a><a href="life-cycle.html">생애 주기</a><a href="support.html">도움말</a><a class="ytl" href="https://www.youtube.com/@ziomapps" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#e62117" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8z"/><path fill="#fff" d="M9.7 15.1 15.5 12 9.7 8.9z"/></svg>YouTube</a><a class="langsw" hreflang="en" lang="en" href="../">English</a></nav></div></header>
 <main class="home">
 <section class="hero">
 <div>
 <p class="eyebrow">ziom · 하타요가 수련 앱</p>
 <h1>하타요가,<br>완전한 균형</h1>
 <p class="sub">한쪽으로 치우치지 않고 모든 방향으로 고르게 움직이는 매일의 수련. 자세와 호흡, 명상을 목소리로 안내합니다.</p>
-<div class="cta"><a class="btn" href="#inside">앱 살펴보기 <span aria-hidden="true">→</span></a><a class="btn ghost" href="dogam/index.html">자세 둘러보기</a></div>
-<p class="soon"><i></i>App Store와 Google Play에 곧 나옵니다</p>
+<div class="cta"><a class="btn" href="#moving">앱 살펴보기 <span aria-hidden="true">→</span></a><a class="btn ghost" href="dogam/index.html">자세 둘러보기</a></div>
+<p class="soon"><i></i><span>App Store와 Google Play에 곧 나옵니다 · <a href="https://www.youtube.com/@ziomapps" rel="noopener">YouTube</a></span></p>
 </div>
-<div class="phones" role="img" aria-label="ziom 앱의 화면: 표지의 경구, 오늘의 수련, 자세 도감"><figure class="phone p2"><img src="../img/app/ko-cover.webp" alt="" width="600" height="1298" loading="lazy"></figure><figure class="phone p3"><img src="../img/app/ko-dogam.webp" alt="" width="600" height="1298" loading="lazy"></figure><figure class="phone p1"><img src="../img/app/ko-today.webp" alt="" width="600" height="1298"></figure></div>
+<div class="phones" role="img" aria-label="ziom 앱의 화면: 수련 탭의 움직이는 수련, 창가 요가원의 오늘, 자세 도감"><figure class="phone p2"><img src="../img/app/ko-practice.webp" alt="" width="600" height="1298" loading="lazy"></figure><figure class="phone p3"><img src="../img/app/ko-dogam.webp" alt="" width="600" height="1298" loading="lazy"></figure><figure class="phone p1"><img src="../img/app/ko-today.webp" alt="" width="600" height="1298"></figure></div>
 </section>
-<dl class="strip"><div><dt>모든 방향으로</dt><dd>앞 · 뒤 · 좌우 · 비틀기 · 거꾸로 서기가 한 번의 수련에 고르게.</dd></div><div><dt>시퀀스 18</dt><dd>하타요가프라디피카에서 오늘의 시퀀스까지.</dd></div><div><dt>목소리 안내</dt><dd>화면을 보지 않고 호흡과 움직임을 따라갑니다.</dd></div><div><dt>내 기기에만</dt><dd>가입이 없고, 수련 기록은 기기 안에만 남습니다.</dd></div></dl>
+<dl class="strip"><div><dt>모든 방향으로</dt><dd>앞 · 뒤 · 좌우 · 비틀기 · 거꾸로 서기가 한 번의 수련에 고르게.</dd></div><div><dt>자세 158</dt><dd>쉬움부터 매우 어려움까지, 라일락이 매트 위에서 보여 줍니다.</dd></div><div><dt>움직이는 수련 10</dt><dd>그림이 직접 움직이고, 목소리가 호흡과 동작을 안내합니다.</dd></div><div><dt>내 기기에만</dt><dd>가입이 없고, 수련 기록은 기기 안에만 남습니다.</dd></div></dl>
+
+<section class="sec split" id="moving">
+<div><p class="eb">움직이는 수련</p><h2>라일락을 따라,<br>처음부터 끝까지</h2><p class="p">앱의 샘플 수련 열 편은 그림이 직접 움직입니다. 화면을 보다가 눈을 감아도 목소리가 다음 동작을 알려 줍니다. 새벽 · 오전 · 오후 · 저녁 · 종합, 30분에서 75분까지.</p><ul class="mvlist"><li><span class="lv">쉬움</span>새벽 요가 30분</li><li><span class="lv">쉬움</span>오전 요가 45분</li><li><span class="lv">쉬움</span>오후 요가 45분</li><li><span class="lv">쉬움</span>저녁 요가 30분</li><li><span class="lv">쉬움</span>종합 요가 60분 · 도구 사용</li><li><span class="lv m">보통</span>새벽 요가 45분</li><li><span class="lv m">보통</span>오전 요가 60분</li><li><span class="lv m">보통</span>오후 요가 60분</li><li><span class="lv m">보통</span>저녁 요가 45분</li><li><span class="lv m">보통</span>종합 요가 75분</li></ul></div>
+<div class="media"><video id="mv" muted loop playsinline preload="none" poster="../img/moving/lilac-poster.webp" data-src="../img/moving/lilac-loop.mp4" aria-label="라일락이 창가 요가원의 매트 위에서 고양이 자세부터 명상까지 이어 가는 모습" width="688" height="456"></video></div>
+</section>
+<section class="sec split rev" id="path">
+<div><p class="eb">수련의 길</p><h2>수련한 날이 쌓이면,<br>다음 곳에 닿습니다</h2><p class="p">창가 요가원에서 시작해 파리 · 런던 · 서울을 지나 1,000일째의 카일라스까지, 마흔한 곳으로 이어지는 길입니다. 그곳의 풍경은 닿는 날에 열리고, 그 전에는 작은 그림으로만 보입니다.</p></div>
+<div class="media road"><img class="strip-art" src="../img/path/road-studio.webp" alt="" width="1400" height="350" loading="lazy"><ul class="places"><li><img src="../img/path/00.webp" alt="" width="52" height="52" loading="lazy"><span>창가 요가원</span><span class="d">0일</span></li><li class="locked"><img src="../img/path/01.webp" alt="" width="52" height="52" loading="lazy"><span>파리 · 에펠탑</span><span class="d">14일</span></li><li class="locked"><img src="../img/path/02.webp" alt="" width="52" height="52" loading="lazy"><span>런던 · 템스 강변</span><span class="d">24일</span></li><li class="locked"><img src="../img/path/03.webp" alt="" width="52" height="52" loading="lazy"><span>서울 · 경복궁</span><span class="d">38일</span></li><li class="locked"><img src="../img/path/04.webp" alt="" width="52" height="52" loading="lazy"><span>아그라 · 타지마할</span><span class="d">54일</span></li><li class="locked"><img src="../img/path/05.webp" alt="" width="52" height="52" loading="lazy"><span>뉴욕 · 센트럴파크</span><span class="d">81일</span></li><li class="locked"><img src="../img/path/06.webp" alt="" width="52" height="52" loading="lazy"><span>노르웨이 · 로포텐의 오로라</span><span class="d">108일</span></li><li class="locked"><img src="../img/path/07.webp" alt="" width="52" height="52" loading="lazy"><span>발리 · 우붓의 계단식 논</span><span class="d">135일</span></li><li class="locked"><img src="../img/path/08.webp" alt="" width="52" height="52" loading="lazy"><span>일본 · 후지산과 벚꽃 호수</span><span class="d">162일</span></li><li class="locked"><img src="../img/path/09.webp" alt="" width="52" height="52" loading="lazy"><span>그리스 · 산토리니</span><span class="d">189일</span></li><li class="more"><span>… 그리고 서른 곳 더</span></li><li class="locked"><img src="../img/path/39.webp" alt="" width="52" height="52" loading="lazy"><span>카일라스</span><span class="d">1,000일</span></li></ul></div>
+</section>
+<div class="gm" id="guide"><section class="sec"><p class="eb">수련 안내 모드 · 1월 공개</p><h2>오늘의 몸을 말하면,<br>오늘의 수련을</h2><p class="p">짧게 대화를 나누면 지금의 몸과 마음에 맞는 시퀀스를 짜 주는 모드입니다. 요가원의 회원권처럼 고르고, 수련 기록과 대화가 쌓일수록 안내가 더 정확해집니다.</p><ul class="tiers"><li><b>주 2회반</b><span>한 주에 두 번, 그날의 몸에 맞춘 수련</span></li><li><b>주 3회반</b><span>한 주에 세 번, 이어지는 흐름으로</span></li><li><b>매일반</b><span>날마다, 어제의 수련을 이어받아</span></li></ul><p class="note">유료 모드이며 1월에 열립니다. 그 밖의 기능은 모두 무료입니다.</p></section></div>
 <section class="inside" id="inside">
 <h2>앱 안을 살펴보세요</h2>
 <p class="lead">앱의 일부를 이 자리에서 바로 볼 수 있습니다.</p>
-<div class="cards"><a class="hcard" href="dogam/index.html"><div class="pic fig"><img src="../img/home-sukhasana.webp" alt="" loading="lazy"></div><div class="tx"><h3>자세 도감</h3><p>도감의 쉬운 자세 50가지. 자세마다 하는 법은 앱이 나온 뒤에 열립니다.</p></div></a><a class="hcard" href="sequences.html"><div class="pic"><img src="../sequences/covers/root-01.webp" alt="" loading="lazy"></div><div class="tx"><h3>시퀀스</h3><p>하타요가프라디피카에서 오늘까지, 열여덟 시퀀스의 차례와 출전.</p></div></a><a class="hcard" href="verses.html"><div class="pic q">“</div><div class="tx"><h3>경구</h3><p>하타요가프라디피카 · 요가수트라 · 바가바드 기따의 311절과 낱말 풀이.</p></div></a><a class="hcard" href="life-cycle.html"><div class="pic life"><img src="../life-cycle/moving/female/bg.webp" alt="" loading="lazy"></div><div class="tx"><h3>생애 주기</h3><p>누워서 깨어나기부터 송장자세의 쉼까지, 일곱 계절의 삶을 한 번의 수련으로.</p></div></a></div>
+<div class="cards"><a class="hcard" href="dogam/index.html"><div class="pic fig"><img src="../dogam/img/app/sukhasana.webp" alt="" loading="lazy"></div><div class="tx"><h3>자세 도감</h3><p>158가지 자세를 라일락의 그림으로. 자세마다 하는 법은 앱이 나온 뒤에 열립니다.</p></div></a><a class="hcard" href="sequences.html"><div class="pic"><img src="../sequences/covers/recent-09.webp" alt="" loading="lazy"></div><div class="tx"><h3>시퀀스</h3><p>하타요가프라디피카에서 오늘까지, 전통과 현대 시퀀스의 차례와 출전.</p></div></a><a class="hcard" href="verses.html"><div class="pic q">“</div><div class="tx"><h3>경구</h3><p>하타요가프라디피카 · 요가수트라 · 바가바드 기따의 311절과 낱말 풀이.</p></div></a><a class="hcard" href="life-cycle.html"><div class="pic life"><img src="../life-cycle/moving/female/bg.webp" alt="" loading="lazy"></div><div class="tx"><h3>생애 주기</h3><p>누워서 깨어나기부터 송장자세의 쉼까지, 일곱 계절의 삶을 한 번의 수련으로.</p></div></a></div>
 </section>
+<div class="yt" id="youtube"><div class="ic"><img src="../img/youtube-channel.png" alt="" width="96" height="96" loading="lazy"></div><section class="sec"><p class="eb">YouTube</p><h2>ziom 채널에서<br>함께 수련하세요</h2><p class="p">샘플 시퀀스를 처음부터 끝까지 따라 하는 수련 영상과 짧은 소개 영상을 올립니다. 첫 영상이 곧 올라옵니다.</p></section><a class="btn yt-b" href="https://www.youtube.com/@ziomapps?sub_confirmation=1" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#e62117" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8z"/><path fill="#fff" d="M9.7 15.1 15.5 12 9.7 8.9z"/></svg>채널 구독하기</a></div>
 <section class="votd" aria-label="오늘의 경구">
 <p class="lbl">오늘의 경구</p>
 <blockquote id="vq"></blockquote>
@@ -121,7 +174,8 @@ const V=[{"id": "hyp-1-1", "w": "하타요가프라디피카", "r": "1.1", "t": 
 const d=new Date(),k=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)%V.length,v=V[k];
 document.getElementById('vq').textContent=v.t;document.getElementById('vs').textContent=v.w+' '+v.r;
 </script>
+<script>{const v=document.getElementById('mv');if(v){const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(!rm&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.25}).observe(v)}}}</script>
 </main>
-<footer class="foot"><div class="wrap"><p><a href="support.html">도움말</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="mailto:hathayoga.hsd@ziomapps.com">hathayoga.hsd@ziomapps.com</a></p><p class="sub">ziom은 의료 서비스가 아닙니다. 지병이 있거나 임신 중이거나 다친 곳이 있다면 수련 전에 의사와 상의해 주세요. 통증이 느껴지면 바로 멈추고 쉬세요.</p><p class="sub">지옴앱스 (ZIOMAPPS) · 대표 허성두 · 사업자등록번호 422-24-02261 · © 2026 ZIOMAPPS</p></div></footer>
+<footer class="foot"><div class="wrap"><p><a href="support.html">도움말</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="https://www.youtube.com/@ziomapps" rel="noopener">YouTube</a> · <a href="mailto:hathayoga.hsd@ziomapps.com">hathayoga.hsd@ziomapps.com</a></p><p class="sub">ziom은 의료 서비스가 아닙니다. 지병이 있거나 임신 중이거나 다친 곳이 있다면 수련 전에 의사와 상의해 주세요. 통증이 느껴지면 바로 멈추고 쉬세요.</p><p class="sub">지옴앱스 (ZIOMAPPS) · 대표 허성두 · 사업자등록번호 422-24-02261 · © 2026 ZIOMAPPS</p></div></footer>
 </body>
 </html>

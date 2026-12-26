@@ -42,3 +42,6 @@ main.wrap{padding-top:40px;padding-bottom:64px}
    a page that says it is light alone (iOS 27.3 · macOS Adaptive Dark Mode, 2026-12-25). */
 html{background:#fff}
 body{color-scheme:only light}
+
+/* Launch day (12-31, once both stores are open): swap the two rules below, so store buttons show and "coming soon" lines go. */
+.launch-only{display:none!important}

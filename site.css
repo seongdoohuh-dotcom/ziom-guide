@@ -43,5 +43,7 @@ main.wrap{padding-top:40px;padding-bottom:64px}
 html{background:#fff}
 body{color-scheme:only light}
 
-/* Launch day (12-31, once both stores are open): swap the two rules below, so store buttons show and "coming soon" lines go. */
-.launch-only{display:none!important}
+/* Store switch. Now: App Store is open, Google Play is not yet, so the Google Play button hides and a "coming soon to Google Play" line shows.
+   When Google Play opens: drop the .play-store rule and hide .play-soon instead (".prelaunch-only,.play-soon{display:none!important}"), then bump the css version. */
+.prelaunch-only{display:none!important}
+.play-store{display:none!important}

@@ -46,3 +46,19 @@ body{color-scheme:only light}
 /* Store switch. Now: App Store and Google Play are both open (12-29). Earlier: App Store open, Google Play not yet, so the Google Play button hides and a "coming soon to Google Play" line shows.
    When Google Play opens: drop the .play-store rule and hide .play-soon instead (".prelaunch-only,.play-soon{display:none!important}"), then bump the css version. */
 .prelaunch-only,.play-soon{display:none!important}
+
+/* Store badges (12-29): official artwork only, never redrawn. Visible badge height = --h; Google's PNG carries
+   transparent padding, which the box crops (ko: rows 29-220 of 250, full width; en: 41-208, cols 41-604). */
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:14px;--h:48px}
+.cta.stores{--h:56px;gap:16px}
+.cta.stores~.cta{margin-top:18px}
+.sb{display:block;flex:none;height:var(--h);line-height:0}
+.sb:hover{opacity:.88}
+.sb img{display:block;height:100%;width:auto;max-width:none}
+.sb.gp{position:relative;overflow:hidden}
+.sb.gp img{position:absolute;left:0;top:0}
+.sb.gp-ko{width:calc(var(--h)*646/192)}
+.sb.gp-ko img{height:calc(var(--h)*250/192);top:calc(var(--h)*-29/192)}
+.sb.gp-en{width:calc(var(--h)*564/168)}
+.sb.gp-en img{height:calc(var(--h)*250/168);top:calc(var(--h)*-41/168);left:calc(var(--h)*-41/168)}
+@media (max-width:560px){.stores,.cta.stores{--h:44px;gap:12px}}

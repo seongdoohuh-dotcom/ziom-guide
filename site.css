@@ -43,7 +43,6 @@ main.wrap{padding-top:40px;padding-bottom:64px}
 html{background:#fff}
 body{color-scheme:only light}
 
-/* Store switch. Now: App Store is open, Google Play is not yet, so the Google Play button hides and a "coming soon to Google Play" line shows.
+/* Store switch. Now: App Store and Google Play are both open (12-29). Earlier: App Store open, Google Play not yet, so the Google Play button hides and a "coming soon to Google Play" line shows.
    When Google Play opens: drop the .play-store rule and hide .play-soon instead (".prelaunch-only,.play-soon{display:none!important}"), then bump the css version. */
-.prelaunch-only{display:none!important}
-.play-store{display:none!important}
+.prelaunch-only,.play-soon{display:none!important}

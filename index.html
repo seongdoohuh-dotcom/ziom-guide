@@ -247,11 +247,11 @@ const V=[{"id": "hyp-1-1", "w": "Hatha Yoga Pradipika", "r": "1.1", "t": "Homage
 const d=new Date(),k=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)%V.length,v=V[k];
 document.getElementById('vq').textContent=v.t;document.getElementById('vs').textContent=v.w+' '+v.r;
 </script>
-<script id="mv-js">{const v=document.getElementById('mv');if(v){const box=v.parentNode,b=box.querySelector('.mvp'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let seen=false,user=still,held=false;
+<script id="mv-js">{const v=document.getElementById('mv');if(v){const box=v.parentNode,b=box.querySelector('.mvp'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let seen=false,user=still,held=false,swap=false;
 const src=()=>matchMedia('(max-width:760px)').matches?v.dataset.s:v.dataset.l,show=()=>box.classList.toggle('stopped',v.paused&&(user||held)),
 load=()=>{if(!v.getAttribute('src')){v.muted=v.defaultMuted=true;v.preload='auto';v.src=src()}},
-gif=()=>{const i=new Image();i.className='mvi';i.alt=v.getAttribute('aria-label');i.onload=()=>{v.hidden=true;b.hidden=true;v.after(i)};i.onerror=()=>{held=true;show()};i.src=src()},
-go=()=>{load();v.play().then(()=>{held=false;show()},e=>{if(e.name!=='NotAllowedError'||held)return show();if(/^((?!chrome|android).)*safari/i.test(navigator.userAgent)&&!box.querySelector('.mvi'))gif();else{held=true;show()}})},
+gif=()=>{if(swap)return;swap=true;const i=new Image();i.className='mvi';i.alt=v.getAttribute('aria-label');i.onload=()=>{v.pause();v.hidden=true;b.hidden=true;box.querySelectorAll('.mvi').forEach(x=>x.remove());v.after(i)};i.onerror=()=>{held=true;show()};i.src=src()},
+go=()=>{load();v.play().then(()=>{held=false;show()},e=>{if(swap||v.hidden)return;if(e.name!=='NotAllowedError'||held)return show();if(/^((?!chrome|android).)*safari/i.test(navigator.userAgent)&&!box.querySelector('.mvi'))gif();else{held=true;show()}})},
 again=e=>{if(e&&e.target instanceof Node&&box.contains(e.target))return;if(seen&&!user&&v.paused&&!v.hidden&&!document.hidden)go()};
 b.hidden=false;if(still)show();else{v.autoplay=true}v.addEventListener('playing',show);
 const tap=()=>{if(v.paused){user=false;go()}else{user=true;v.pause();show()}};v.addEventListener('click',tap);b.addEventListener('click',tap);
